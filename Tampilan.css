@@ -1,0 +1,431 @@
+/* Reset dan Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body { 
+    background: #f5f8ff; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Watermark background memakai logo perusahaan */
+body:before {
+    content: '';
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100%;
+height: 100%;
+    background: url('logo.png') no-repeat center center;
+    background-size: 60vw auto;
+    opacity: 0.15; 
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* Container Styles */
+.container-scroller {
+    position: relative;
+    z-index: 2;
+}
+
+.container-fluid {
+    padding: 0;
+}
+
+.page-body-wrapper {
+    min-height: 100vh;
+}
+
+.full-page-wrapper {
+    min-height: 100vh;
+}
+
+.content-wrapper {
+    min-height: 100vh;
+    background: #f8fbff !important;
+    padding-top: 30px;
+}
+
+
+
+/* Login Card */
+.login-card { 
+    border-radius: 12px; 
+    overflow: hidden; 
+    box-shadow: 0 12px 30px rgba(20,28,58,.15); 
+    max-width: 450px; 
+    margin: 0 auto; 
+    background: white;
+    position: relative;
+    z-index: 2;
+}
+
+/* Login Hero Section */
+.login-hero {
+    background: linear-gradient(180deg, #05339C 0%, #05339C 100%);
+    color: #fff; 
+    text-align: center; 
+    padding: 25px 20px;
+}
+
+.login-hero img { 
+    height: 100px; 
+}
+
+.login-title { 
+    font-weight: 700; 
+    letter-spacing: .3px; 
+    margin: 8px 0 3px; 
+    font-size: 1.3rem;
+}
+
+.login-sub { 
+    opacity: .9; 
+    font-size: 12px; 
+    margin: 0; 
+}
+
+/* Auth Form */
+.auth-form-light { 
+    border-top-left-radius: 0; 
+    border-top-right-radius: 0; 
+    box-shadow: none; 
+    padding: 25px 20px !important; 
+    background: white;
+}
+
+/* Form Groups */
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 0.4rem;
+    display: block;
+    font-size: 0.85rem;
+}
+
+/* Input Groups */
+.input-group {
+    display: flex;
+    width: 100%;
+}
+
+.input-group-prepend {
+    display: flex;
+}
+
+.input-group-text { 
+    background: #f3f6ff; 
+    border: 1px solid #e9ecef;
+    border-right: none;
+    border-radius: 6px 0 0 6px;
+    padding: 12px 15px;
+    color: #05339C;
+    font-size: 1rem;
+}
+
+.form-control {
+    display: block;
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 0.9rem;
+    font-weight: 400;
+    line-height: 1.4;
+    color: #495057;
+    background-color: #fff;
+    background-clip: padding-box;
+    border: 1px solid #e9ecef;
+    border-left: none;
+    border-radius: 0 5px 5px 0;
+    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.form-control:focus {
+    color: #495057;
+    background-color: #fff;
+    border-color: #05339C;
+    outline: 0;
+    box-shadow: 0 0 0 0.2rem rgba(5, 51, 156, 0.25);
+}
+
+.form-control::placeholder {
+    color: #6c757d;
+    opacity: 1;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    font-weight: 400;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: middle;
+    user-select: none;
+    border: 1px solid transparent;
+    padding: 0.6rem 1.2rem;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    border-radius: 0.3rem;
+    transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.btn-primary { 
+    background: #2e49d6; 
+    border-color: #2e49d6; 
+    color: white;
+}
+
+.btn-primary:hover { 
+    background: #233ab8; 
+    border-color: #233ab8; 
+    color: white;
+}
+
+.btn-block {
+    display: block;
+    width: 100%;
+}
+
+.btn-lg {
+    padding: 0.7rem 1.2rem;
+    font-size: 0.95rem;
+    line-height: 1.4;
+    border-radius: 0.4rem;
+}
+
+.font-weight-medium {
+    font-weight: 500;
+}
+
+.auth-form-btn {
+    margin-top: 0.8rem;
+}
+
+/* Text Styles */
+.text-center {
+    text-align: center;
+}
+
+.text-muted {
+    color: #6c757d !important;
+}
+
+.mt-4 {
+    margin-top: 1.5rem !important;
+}
+
+.mt-3 {
+    margin-top: 1rem !important;
+}
+
+.mb-0 {
+    margin-bottom: 0 !important;
+}
+
+.pt-3 {
+    padding-top: 1rem !important;
+}
+
+/* Form Switch Links */
+.form-switch a {
+    color: #2e49d6;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.form-switch a:hover {
+    color: #233ab8;
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .login-card {
+        max-width: 400px;
+        margin: 20px auto;
+    }
+    
+    .content-wrapper {
+        padding-top: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .login-card {
+        margin: 15px;
+        max-width: 100%;
+    }
+    
+    .login-hero {
+        padding: 20px 15px;
+    }
+    
+    .login-title {
+        font-size: 1.2rem;
+    }
+    
+    .auth-form-light {
+        padding: 20px 15px !important;
+    }
+    
+    .content-wrapper {
+        padding-top: 15px;
+    }
+}
+
+@media (max-width: 576px) {
+    .login-card {
+        margin: 10px;
+        max-width: 100%;
+        border-radius: 8px;
+    }
+    
+    .login-hero {
+        padding: 15px 12px;
+    }
+    
+    .login-hero img {
+        height: 70px;
+    }
+    
+    .login-title {
+        font-size: 1rem;
+        margin: 6px 0 2px;
+    }
+    
+    .login-sub {
+        font-size: 11px;
+    }
+    
+    .auth-form-light {
+        padding: 15px 12px !important;
+    }
+    
+    .form-group {
+        margin-bottom: 0.8rem;
+    }
+    
+    .form-group label {
+        font-size: 0.8rem;
+        margin-bottom: 0.3rem;
+    }
+    
+    .form-control {
+        padding: 8px 10px;
+        font-size: 0.85rem;
+    }
+    
+    .input-group-text {
+        padding: 8px 10px;
+        font-size: 0.85rem;
+    }
+    
+    .btn {
+        padding: 0.5rem 1rem;
+        font-size: 0.85rem;
+    }
+    
+    .btn-lg {
+        padding: 0.6rem 1rem;
+        font-size: 0.9rem;
+    }
+    
+    .content-wrapper {
+        padding-top: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .login-card {
+        margin: 8px;
+        border-radius: 6px;
+    }
+    
+    .login-hero {
+        padding: 12px 10px;
+    }
+    
+    .login-hero img {
+        height: 60px;
+    }
+    
+    .login-title {
+        font-size: 0.95rem;
+        margin: 4px 0 2px;
+    }
+    
+    .login-sub {
+        font-size: 10px;
+    }
+    
+    .auth-form-light {
+        padding: 12px 10px !important;
+    }
+    
+    .form-group {
+        margin-bottom: 0.7rem;
+    }
+    
+    .form-control {
+        padding: 7px 8px;
+        font-size: 0.8rem;
+    }
+    
+    .input-group-text {
+        padding: 7px 8px;
+        font-size: 0.8rem;
+    }
+    
+    .btn {
+        padding: 0.45rem 0.8rem;
+        font-size: 0.8rem;
+    }
+    
+    .btn-lg {
+        padding: 0.55rem 0.8rem;
+        font-size: 0.85rem;
+    }
+    
+    .text-muted {
+        font-size: 0.75rem;
+    }
+    
+    .form-switch p {
+        font-size: 0.8rem;
+    }
+}
+
+/* Animasi */
+.login-card {
+    animation: slideInUp 0.6s ease-out;
+}
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Hover Effects */
+.form-control:hover {
+    border-color: #05339C;
+}
+
+.btn-primary:active {
+    background: #1e3a9a;
+    border-color: #1e3a9a;
+}
